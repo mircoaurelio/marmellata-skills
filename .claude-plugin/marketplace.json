@@ -1,0 +1,12 @@
+{
+  "name": "marmellata-lab",
+  "description": "Skill e metodo di lavoro di Marmellata Lab per Claude",
+  "owner": { "name": "Marmellata Lab" },
+  "plugins": [
+    {
+      "name": "marmellata",
+      "source": "./plugins/marmellata",
+      "description": "Il contesto dell'agenzia, le bozze da approvare, i segnali di scrittura AI e la creazione dei progetti cliente"
+    }
+  ]
+}
