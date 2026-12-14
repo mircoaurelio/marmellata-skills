@@ -30,6 +30,11 @@ oppure incolla a Claude Code il link di questa repo e chiedigli di installarla.
 **Una skill sola, a mano:** scarica la cartella della skill da `plugins/marmellata/skills/`,
 comprimila in zip e caricala da *Impostazioni › Capabilities › Skills*.
 
+## Area di lavoro
+La cartella [`area-di-lavoro/`](area-di-lavoro/) è il modello vuoto della repo privata di lavoro:
+`CLAUDE.md`, impostazioni e regole in `.claude/`, una cartella per cliente con `CLIENTE.md`,
+e `automazioni/`. Si copia in una repo privata e si compila: i dati dei clienti non vanno mai qui.
+
 ## Quando cambia qualcosa
 Si modifica la skill qui, si alza `version` in `plugins/marmellata/.claude-plugin/plugin.json`
 e gli aggiornamenti arrivano a tutti. Una persona del team è responsabile di questa repo.

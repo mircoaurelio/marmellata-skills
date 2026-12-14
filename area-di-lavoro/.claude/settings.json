@@ -1,0 +1,20 @@
+{
+  "extraKnownMarketplaces": {
+    "marmellata-lab": {
+      "source": {
+        "source": "github",
+        "repo": "mircoaurelio/marmellata-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "marmellata@marmellata-lab": true
+  },
+  "permissions": {
+    "deny": [
+      "Read(./**/*.env)",
+      "Read(./**/fee*)",
+      "Read(./**/preventiv*)"
+    ]
+  }
+}
